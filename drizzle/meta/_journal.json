@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1789008160714,
+      "tag": "0000_sad_adam_destine",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1789009565174,
+      "tag": "0001_swift_invaders",
+      "breakpoints": true
+    }
+  ]
+}
